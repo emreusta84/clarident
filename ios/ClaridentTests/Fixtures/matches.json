@@ -1,0 +1,168 @@
+[
+  {
+    "clinic": {
+      "dentist_name": "Dr. Elif Kaya",
+      "clinic_name": "Kaya Estetik Diş Kliniği",
+      "license_number": "TDB-34-10137",
+      "city": "İstanbul",
+      "district": "Nişantaşı",
+      "latitude": 41.052,
+      "longitude": 28.994,
+      "primary_specialty": "cosmetic",
+      "sub_specialties": [
+        "prosthodontics"
+      ],
+      "years_experience": 14,
+      "languages": [
+        "tr",
+        "en",
+        "de"
+      ],
+      "procedures": [
+        {
+          "code": "emax_veneer",
+          "min_price": 15500,
+          "max_price": 28500
+        },
+        {
+          "code": "zirconia_crown",
+          "min_price": 10500,
+          "max_price": 21000
+        },
+        {
+          "code": "whitening_office",
+          "min_price": 8000,
+          "max_price": 15500
+        },
+        {
+          "code": "composite_bonding",
+          "min_price": 4000,
+          "max_price": 9000
+        },
+        {
+          "code": "scaling_polish",
+          "min_price": 2500,
+          "max_price": 6000
+        },
+        {
+          "code": "composite_filling",
+          "min_price": 3000,
+          "max_price": 8000
+        },
+        {
+          "code": "extraction_simple",
+          "min_price": 2500,
+          "max_price": 6500
+        }
+      ],
+      "brands": [
+        "E-max",
+        "Ivoclar",
+        "Philips Zoom"
+      ],
+      "equipment": [
+        "digital_smile_design",
+        "intraoral_scanner",
+        "cad_cam"
+      ],
+      "price_tier": "premium",
+      "accepts_international": true,
+      "avg_response_hours": 4,
+      "bio": "Gülüş tasarımı ve E-max lamina kaplama üzerine yoğunlaşıyorum. Ön dişlerdeki renk değişikliği, kırık ve şekil bozukluklarını dijital gülüş tasarımıyla planlayıp minimal aşındırmayla tedavi ediyoruz.",
+      "id": "18641fa3-bc29-4d6d-bf07-6bf96f6ef633"
+    },
+    "match_percent": 97,
+    "distance_km": 5.0,
+    "reasons": [
+      "Uzmanlık: Estetik diş hekimliği",
+      "Önerilen 2 işlemin tamamını yapıyor",
+      "14 yıl deneyim",
+      "Dijital gülüş tasarımı, Ağız içi tarayıcı mevcut",
+      "İstanbul içinde, yaklaşık 5 km",
+      "Klinik profili şikâyetinizle yüksek oranda örtüşüyor"
+    ],
+    "summary": "%97 eşleşme — Uzmanlık: Estetik diş hekimliği, Önerilen 2 işlemin tamamını yapıyor, 14 yıl deneyim",
+    "breakdown": {
+      "semantic": 1.0,
+      "specialty": 1.0,
+      "expertise": 1.0,
+      "fit": 0.7335
+    }
+  },
+  {
+    "clinic": {
+      "dentist_name": "Dr. Nazlı Çetin",
+      "clinic_name": "Çetin Gülüş Tasarımı",
+      "license_number": "TDB-42-13014",
+      "city": "Konya",
+      "district": "Selçuklu",
+      "latitude": 37.93,
+      "longitude": 32.5,
+      "primary_specialty": "cosmetic",
+      "sub_specialties": [
+        "orthodontics"
+      ],
+      "years_experience": 8,
+      "languages": [
+        "tr"
+      ],
+      "procedures": [
+        {
+          "code": "emax_veneer",
+          "min_price": 12000,
+          "max_price": 22000
+        },
+        {
+          "code": "composite_bonding",
+          "min_price": 3000,
+          "max_price": 7000
+        },
+        {
+          "code": "whitening_office",
+          "min_price": 6000,
+          "max_price": 12000
+        },
+        {
+          "code": "clear_aligners",
+          "min_price": 80000,
+          "max_price": 180000
+        },
+        {
+          "code": "scaling_polish",
+          "min_price": 2000,
+          "max_price": 4500
+        }
+      ],
+      "brands": [
+        "E-max",
+        "Invisalign"
+      ],
+      "equipment": [
+        "digital_smile_design",
+        "intraoral_scanner"
+      ],
+      "price_tier": "standard",
+      "accepts_international": false,
+      "avg_response_hours": 6,
+      "bio": "Beyazlatma, bonding ve lamina ile doğal görünümlü gülüş tasarımı. Hafif çapraşıklıkta önce şeffaf plakla hizalama öneriyorum.",
+      "id": "5a5fe22f-363f-4de5-9a09-bcc18919a492"
+    },
+    "match_percent": 91,
+    "distance_km": 456.6,
+    "reasons": [
+      "Uzmanlık: Estetik diş hekimliği",
+      "Önerilen 2 işlemin tamamını yapıyor",
+      "8 yıl deneyim",
+      "Dijital gülüş tasarımı, Ağız içi tarayıcı mevcut",
+      "Bütçe tercihinizle uyumlu",
+      "Klinik profili şikâyetinizle yüksek oranda örtüşüyor"
+    ],
+    "summary": "%91 eşleşme — Uzmanlık: Estetik diş hekimliği, Önerilen 2 işlemin tamamını yapıyor, 8 yıl deneyim",
+    "breakdown": {
+      "semantic": 0.943,
+      "specialty": 1.0,
+      "expertise": 0.8667,
+      "fit": 0.5238
+    }
+  }
+]

@@ -1,0 +1,61 @@
+name: Clarident
+options:
+  bundleIdPrefix: app.clarident
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    SWIFT_STRICT_CONCURRENCY: targeted
+    DEVELOPMENT_LANGUAGE: tr
+targets:
+  Clarident:
+    type: application
+    platform: iOS
+    sources:
+      - path: Clarident
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.clarident.ios
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        CODE_SIGN_STYLE: Automatic
+    info:
+      path: Clarident/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: Clarident
+        CFBundleDevelopmentRegion: tr
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSCameraUsageDescription: Ağız içi fotoğrafınızı çekip ön değerlendirme raporu oluşturmak için kameraya erişim gerekir.
+        NSPhotoLibraryUsageDescription: Galerinizden bir ağız içi fotoğrafı seçebilmeniz için erişim gerekir.
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        APIBaseURL: http://localhost:8000
+  ClaridentTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: ClaridentTests
+    dependencies:
+      - target: Clarident
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: app.clarident.ios.tests
+schemes:
+  Clarident:
+    build:
+      targets:
+        Clarident: all
+        ClaridentTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - ClaridentTests

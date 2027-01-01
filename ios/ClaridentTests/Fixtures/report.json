@@ -1,0 +1,75 @@
+{
+  "id": "09b520d8-19ba-450d-a13c-462759c9a813",
+  "created_at": "2027-01-01T11:22:05Z",
+  "complaint": "",
+  "provider": "mock",
+  "observations": [
+    {
+      "code": "anterior_chipping",
+      "label": "Ön dişte kırık",
+      "description": "Üst orta kesici dişin kesici kenarında küçük bir kırık görülüyor.",
+      "confidence": 0.91,
+      "regions": [
+        "upper_anterior"
+      ]
+    },
+    {
+      "code": "incisal_wear",
+      "label": "Kesici kenar aşınması",
+      "description": "Üst ön dişlerin kenarlarında düzleşme ve hafif aşınma var.",
+      "confidence": 0.58,
+      "regions": [
+        "upper_anterior"
+      ]
+    }
+  ],
+  "affected_regions": [
+    "upper_anterior"
+  ],
+  "suggested_categories": [
+    "restorative",
+    "veneers"
+  ],
+  "complexity_level": "low",
+  "confidence_score": 0.84,
+  "limitations": [
+    "Kırığın sinire yakınlığı fotoğraftan anlaşılamaz.",
+    "Fotoğraf yalnızca görünen yüzeyleri gösterir; diş arası çürükler ve dolgu altları görülemez.",
+    "Röntgen olmadan kök, sinir ve çene kemiği durumu değerlendirilemez."
+  ],
+  "estimate": {
+    "currency": "TRY",
+    "tariff_version": "2027.1",
+    "items": [
+      {
+        "procedure_code": "composite_bonding",
+        "name": "Kompozit bonding",
+        "category": "restorative",
+        "unit": "per_tooth",
+        "quantity": 1,
+        "min_total": 3000,
+        "max_total": 7000,
+        "visits_min": 1,
+        "visits_max": 1
+      },
+      {
+        "procedure_code": "emax_veneer",
+        "name": "E-max lamina kaplama",
+        "category": "veneers",
+        "unit": "per_tooth",
+        "quantity": 2,
+        "min_total": 24000,
+        "max_total": 44000,
+        "visits_min": 2,
+        "visits_max": 3
+      }
+    ],
+    "total_min": 27000,
+    "total_max": 51000,
+    "visits_min": 3,
+    "visits_max": 4,
+    "duration_weeks_min": 1,
+    "duration_weeks_max": 2
+  },
+  "disclaimer": "Bu rapor yapay zekâ destekli bir ön değerlendirmedir; teşhis veya tedavi planı değildir. Kesin değerlendirme için diş hekimi muayenesi ve gerekirse röntgen gerekir."
+}

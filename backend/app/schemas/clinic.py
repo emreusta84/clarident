@@ -72,9 +72,22 @@ class ProcedureOut(BaseModel):
     max_price: int
 
 
+class CityOut(BaseModel):
+    name: str
+    latitude: float
+    longitude: float
+
+
+class EquipmentOut(BaseModel):
+    code: str
+    label: str
+
+
 class CatalogOut(BaseModel):
     currency: str
     procedures: list[ProcedureOut]
     specialties: list[str]
     equipment: list[str]
     cities: list[str]
+    city_locations: list[CityOut]
+    equipment_options: list[EquipmentOut]

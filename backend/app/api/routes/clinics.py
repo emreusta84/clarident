@@ -7,7 +7,14 @@ from app.api.deps import CurrentDentist, CurrentUser, SessionDep
 from app.core.errors import ApiError
 from app.models import Clinic
 from app.models.enums import Specialty
-from app.schemas.clinic import CatalogOut, ClinicIn, ClinicOut, ProcedureOut
+from app.schemas.clinic import (
+    CatalogOut,
+    CityOut,
+    ClinicIn,
+    ClinicOut,
+    EquipmentOut,
+    ProcedureOut,
+)
 from app.services.clinic_text import EQUIPMENT_LABELS, clinic_embedding_text
 from app.services.embeddings import get_embedder
 from app.services.geo import city_coordinates
@@ -25,6 +32,13 @@ async def catalog():
         specialties=[s.value for s in Specialty],
         equipment=list(EQUIPMENT_LABELS),
         cities=list(city_coordinates()),
+        city_locations=[
+            CityOut(name=name, latitude=lat, longitude=lon)
+            for name, (lat, lon) in city_coordinates().items()
+        ],
+        equipment_options=[
+            EquipmentOut(code=code, label=label) for code, label in EQUIPMENT_LABELS.items()
+        ],
     )
 
 

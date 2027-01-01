@@ -12,3 +12,4 @@ ios/build/
 ios/DerivedData/
 xcuserdata/
 *.xcuserstate
+ios/Clarident/Resources/Info.plist

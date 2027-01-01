@@ -110,3 +110,6 @@ async def test_catalog_lists_tariff_procedures(client):
     assert body["currency"] == "TRY"
     assert "implant_single" in {p["code"] for p in body["procedures"]}
     assert "İstanbul" in body["cities"]
+    istanbul = next(c for c in body["city_locations"] if c["name"] == "İstanbul")
+    assert round(istanbul["latitude"]) == 41
+    assert all(option["label"] for option in body["equipment_options"])
