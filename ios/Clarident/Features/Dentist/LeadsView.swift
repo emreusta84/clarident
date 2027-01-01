@@ -126,13 +126,30 @@ struct LeadDetailView: View {
     private func statusCard(_ lead: Consultation) -> some View {
         Card {
             Text("Durum").font(.headline)
-            Picker("Durum", selection: Binding(
-                get: { lead.status },
-                set: { status in Task { await model.setStatus(status, for: lead) } }
-            )) {
-                ForEach(ConsultationStatus.allCases) { Text($0.title).tag($0) }
+            // A segmented control truncates "Randevu verildi" on standard-width phones.
+            LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 8) {
+                ForEach(ConsultationStatus.allCases) { status in
+                    let isSelected = lead.status == status
+                    Button {
+                        guard !isSelected else { return }
+                        Task { await model.setStatus(status, for: lead) }
+                    } label: {
+                        Text(status.title)
+                            .font(.subheadline.weight(.semibold))
+                            .lineLimit(1)
+                            .minimumScaleFactor(0.8)
+                            .frame(maxWidth: .infinity)
+                            .padding(.vertical, 10)
+                            .foregroundStyle(isSelected ? Color.white : Theme.brand)
+                            .background(
+                                isSelected ? Theme.brand : Theme.brand.opacity(0.12),
+                                in: RoundedRectangle(cornerRadius: 10)
+                            )
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityAddTraits(isSelected ? .isSelected : [])
+                }
             }
-            .pickerStyle(.segmented)
             if let message = model.errorMessage {
                 ErrorBanner(message: message)
             }
