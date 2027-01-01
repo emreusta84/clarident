@@ -14,10 +14,13 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.database import get_engine, get_sessionmaker
 from app.core.security import hash_password
-from app.models import Clinic, PatientProfile, User
+from app.models import Clinic, PatientProfile, Report, User
 from app.models.enums import BudgetTier, UserRole
+from app.services.ai_pipeline import MOCK_CASES, Assessment, apply_output_guardrails
 from app.services.clinic_text import clinic_embedding_text
+from app.services.cost_estimator import estimate_costs
 from app.services.embeddings import get_embedder
+from app.services.reports import build_report
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 DEMO_PASSWORD = "Demo1234!"
@@ -99,11 +102,39 @@ async def seed_patients(session: AsyncSession, password_hash: str) -> list[User]
     return patients
 
 
+SAMPLE_REPORTS = [
+    (0, "crowding_discoloration", "Alt ön dişlerim üst üste bindi, rengi de sarardı."),
+    (1, "recession_missing", "Diş etlerim çekiliyor, arkada eksik dişim var."),
+    (2, "chipped_anterior", "Ön dişimin ucu kırıldı."),
+]
+
+
+async def seed_reports(session: AsyncSession, patients: list[User]) -> list[Report]:
+    embedder = get_embedder()
+    reports = []
+    for patient_index, case, complaint in SAMPLE_REPORTS:
+        patient = patients[patient_index]
+        extraction = apply_output_guardrails(MOCK_CASES[case])
+        assessment = Assessment(
+            extraction=extraction,
+            estimate=estimate_costs(extraction.suggested_categories, extraction.complexity_level),
+            provider="mock",
+        )
+        report = await build_report(
+            patient.id, assessment, complaint, patient.patient_profile.dental_history, embedder
+        )
+        session.add(report)
+        reports.append(report)
+    await session.flush()
+    return reports
+
+
 async def seed(session: AsyncSession) -> None:
     # One bcrypt round for all demo accounts keeps container startup fast.
     password_hash = hash_password(DEMO_PASSWORD)
     await seed_clinics(session, password_hash)
-    await seed_patients(session, password_hash)
+    patients = await seed_patients(session, password_hash)
+    await seed_reports(session, patients)
     await session.commit()
 
 
