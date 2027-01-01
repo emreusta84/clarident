@@ -1,6 +1,13 @@
 from fastapi import FastAPI
 
-app = FastAPI(title="Clarident API", version="0.1.0")
+from app.api.router import api_router
+
+app = FastAPI(
+    title="Clarident API",
+    version="0.1.0",
+    description="Dental pre-assessment, cost estimation and specialist matching.",
+)
+app.include_router(api_router)
 
 
 @app.get("/health", tags=["meta"])

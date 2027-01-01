@@ -1,0 +1,1405 @@
+[
+  {
+    "dentist_name": "Dr. Elif Kaya",
+    "clinic_name": "Kaya Estetik Diş Kliniği",
+    "city": "İstanbul",
+    "district": "Nişantaşı",
+    "latitude": 41.052,
+    "longitude": 28.994,
+    "primary_specialty": "cosmetic",
+    "sub_specialties": [
+      "prosthodontics"
+    ],
+    "years_experience": 14,
+    "languages": [
+      "tr",
+      "en",
+      "de"
+    ],
+    "procedures": [
+      {
+        "code": "emax_veneer",
+        "min_price": 15500,
+        "max_price": 28500
+      },
+      {
+        "code": "zirconia_crown",
+        "min_price": 10500,
+        "max_price": 21000
+      },
+      {
+        "code": "whitening_office",
+        "min_price": 8000,
+        "max_price": 15500
+      },
+      {
+        "code": "composite_bonding",
+        "min_price": 4000,
+        "max_price": 9000
+      },
+      {
+        "code": "scaling_polish",
+        "min_price": 2500,
+        "max_price": 6000
+      },
+      {
+        "code": "composite_filling",
+        "min_price": 3000,
+        "max_price": 8000
+      },
+      {
+        "code": "extraction_simple",
+        "min_price": 2500,
+        "max_price": 6500
+      }
+    ],
+    "brands": [
+      "E-max",
+      "Ivoclar",
+      "Philips Zoom"
+    ],
+    "equipment": [
+      "digital_smile_design",
+      "intraoral_scanner",
+      "cad_cam"
+    ],
+    "price_tier": "premium",
+    "accepts_international": true,
+    "avg_response_hours": 4,
+    "bio": "Gülüş tasarımı ve E-max lamina kaplama üzerine yoğunlaşıyorum. Ön dişlerdeki renk değişikliği, kırık ve şekil bozukluklarını dijital gülüş tasarımıyla planlayıp minimal aşındırmayla tedavi ediyoruz.",
+    "license_number": "TDB-34-10137",
+    "email": "klinik01@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. Mert Demir",
+    "clinic_name": "Demir Ortodonti Merkezi",
+    "city": "İstanbul",
+    "district": "Kadıköy",
+    "latitude": 40.99,
+    "longitude": 29.03,
+    "primary_specialty": "orthodontics",
+    "sub_specialties": [
+      "pedodontics"
+    ],
+    "years_experience": 11,
+    "languages": [
+      "tr",
+      "en"
+    ],
+    "procedures": [
+      {
+        "code": "clear_aligners",
+        "min_price": 80000,
+        "max_price": 180000
+      },
+      {
+        "code": "fixed_braces",
+        "min_price": 60000,
+        "max_price": 120000
+      },
+      {
+        "code": "retainer",
+        "min_price": 5000,
+        "max_price": 10000
+      },
+      {
+        "code": "scaling_polish",
+        "min_price": 2000,
+        "max_price": 4500
+      }
+    ],
+    "brands": [
+      "Invisalign",
+      "Damon"
+    ],
+    "equipment": [
+      "intraoral_scanner",
+      "cbct_3d"
+    ],
+    "price_tier": "standard",
+    "accepts_international": false,
+    "avg_response_hours": 6,
+    "bio": "Çapraşıklık, diş sıkışıklığı ve kapanış bozukluklarında şeffaf plak ve sabit tel tedavisi uyguluyorum. Yetişkin ortodontisi ve Invisalign vakalarında deneyimliyim.",
+    "license_number": "TDB-34-10274",
+    "email": "klinik02@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. Zeynep Arslan",
+    "clinic_name": "Arslan İmplant ve Cerrahi",
+    "city": "İstanbul",
+    "district": "Şişli",
+    "latitude": 41.06,
+    "longitude": 28.987,
+    "primary_specialty": "implantology",
+    "sub_specialties": [
+      "oral_surgery",
+      "prosthodontics"
+    ],
+    "years_experience": 18,
+    "languages": [
+      "tr",
+      "en",
+      "ar"
+    ],
+    "procedures": [
+      {
+        "code": "implant_single",
+        "min_price": 32500,
+        "max_price": 71500
+      },
+      {
+        "code": "extraction_surgical",
+        "min_price": 6500,
+        "max_price": 15500
+      },
+      {
+        "code": "extraction_simple",
+        "min_price": 2500,
+        "max_price": 6500
+      },
+      {
+        "code": "zirconia_crown",
+        "min_price": 10500,
+        "max_price": 21000
+      },
+      {
+        "code": "scaling_polish",
+        "min_price": 2500,
+        "max_price": 6000
+      }
+    ],
+    "brands": [
+      "Straumann",
+      "Nobel Biocare"
+    ],
+    "equipment": [
+      "cbct_3d",
+      "intraoral_scanner",
+      "sedation"
+    ],
+    "price_tier": "premium",
+    "accepts_international": true,
+    "avg_response_hours": 3,
+    "bio": "Eksik dişlerde implant, kemik grefti ve cerrahi çekim yapıyorum. Tek diş implanttan tam çene rehabilitasyonuna kadar Straumann sistemleriyle çalışıyoruz; kaygılı hastalar için sedasyon seçeneği var.",
+    "license_number": "TDB-34-10411",
+    "email": "klinik03@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. Can Yıldız",
+    "clinic_name": "Yıldız Ağız ve Diş Sağlığı",
+    "city": "İstanbul",
+    "district": "Beşiktaş",
+    "latitude": 41.043,
+    "longitude": 29.007,
+    "primary_specialty": "endodontics",
+    "sub_specialties": [
+      "general"
+    ],
+    "years_experience": 9,
+    "languages": [
+      "tr",
+      "en"
+    ],
+    "procedures": [
+      {
+        "code": "root_canal",
+        "min_price": 5000,
+        "max_price": 12000
+      },
+      {
+        "code": "composite_filling",
+        "min_price": 2500,
+        "max_price": 6000
+      },
+      {
+        "code": "zirconia_crown",
+        "min_price": 8000,
+        "max_price": 16000
+      },
+      {
+        "code": "scaling_polish",
+        "min_price": 2000,
+        "max_price": 4500
+      }
+    ],
+    "brands": [
+      "VDW",
+      "Dentsply"
+    ],
+    "equipment": [
+      "microscope",
+      "cbct_3d"
+    ],
+    "price_tier": "standard",
+    "accepts_international": false,
+    "avg_response_hours": 8,
+    "bio": "Mikroskop altında kanal tedavisi ve kanal yenileme yapıyorum. Derin çürük, diş ağrısı ve kırık dişlerde dişi çekmeden kurtarmaya odaklanıyorum.",
+    "license_number": "TDB-34-10548",
+    "email": "klinik04@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. Ayşe Şahin",
+    "clinic_name": "Şahin Periodontoloji Kliniği",
+    "city": "İstanbul",
+    "district": "Bakırköy",
+    "latitude": 40.98,
+    "longitude": 28.872,
+    "primary_specialty": "periodontology",
+    "sub_specialties": [
+      "implantology"
+    ],
+    "years_experience": 16,
+    "languages": [
+      "tr"
+    ],
+    "procedures": [
+      {
+        "code": "perio_deep_cleaning",
+        "min_price": 4000,
+        "max_price": 9000
+      },
+      {
+        "code": "gum_graft",
+        "min_price": 12000,
+        "max_price": 25000
+      },
+      {
+        "code": "scaling_polish",
+        "min_price": 2000,
+        "max_price": 4500
+      },
+      {
+        "code": "implant_single",
+        "min_price": 25000,
+        "max_price": 55000
+      }
+    ],
+    "brands": [
+      "Geistlich",
+      "Straumann"
+    ],
+    "equipment": [
+      "dental_laser",
+      "cbct_3d"
+    ],
+    "price_tier": "standard",
+    "accepts_international": false,
+    "avg_response_hours": 12,
+    "bio": "Diş eti çekilmesi, diş eti kanaması ve diş taşı kaynaklı iltihaplarda küretaj ve diş eti grefti uyguluyorum. Pembe estetik ve implant çevresi doku sağlığı ilgi alanım.",
+    "license_number": "TDB-34-10685",
+    "email": "klinik05@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. Burak Özkan",
+    "clinic_name": "Özkan Diş Polikliniği",
+    "city": "İstanbul",
+    "district": "Ümraniye",
+    "latitude": 41.016,
+    "longitude": 29.124,
+    "primary_specialty": "general",
+    "sub_specialties": [
+      "cosmetic"
+    ],
+    "years_experience": 6,
+    "languages": [
+      "tr"
+    ],
+    "procedures": [
+      {
+        "code": "whitening_home",
+        "min_price": 3000,
+        "max_price": 6500
+      },
+      {
+        "code": "whitening_office",
+        "min_price": 5000,
+        "max_price": 9500
+      },
+      {
+        "code": "composite_bonding",
+        "min_price": 2500,
+        "max_price": 5500
+      },
+      {
+        "code": "root_canal",
+        "min_price": 4000,
+        "max_price": 9500
+      },
+      {
+        "code": "scaling_polish",
+        "min_price": 1500,
+        "max_price": 3500
+      },
+      {
+        "code": "composite_filling",
+        "min_price": 2000,
+        "max_price": 5000
+      },
+      {
+        "code": "extraction_simple",
+        "min_price": 1500,
+        "max_price": 4000
+      }
+    ],
+    "brands": [
+      "Opalescence"
+    ],
+    "equipment": [
+      "intraoral_scanner"
+    ],
+    "price_tier": "economy",
+    "accepts_international": false,
+    "avg_response_hours": 10,
+    "bio": "Aile diş hekimliği yapıyoruz: dolgu, diş taşı temizliği, beyazlatma ve basit çekimler. Uygun fiyatlı, anlaşılır tedavi planları sunuyoruz.",
+    "license_number": "TDB-34-10822",
+    "email": "klinik06@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. Selin Aydın",
+    "clinic_name": "Aydın Gülüş Stüdyosu",
+    "city": "Ankara",
+    "district": "Çankaya",
+    "latitude": 39.908,
+    "longitude": 32.86,
+    "primary_specialty": "cosmetic",
+    "sub_specialties": [
+      "prosthodontics",
+      "orthodontics"
+    ],
+    "years_experience": 12,
+    "languages": [
+      "tr",
+      "en"
+    ],
+    "procedures": [
+      {
+        "code": "emax_veneer",
+        "min_price": 15500,
+        "max_price": 28500
+      },
+      {
+        "code": "composite_bonding",
+        "min_price": 4000,
+        "max_price": 9000
+      },
+      {
+        "code": "whitening_office",
+        "min_price": 8000,
+        "max_price": 15500
+      },
+      {
+        "code": "zirconia_crown",
+        "min_price": 10500,
+        "max_price": 21000
+      },
+      {
+        "code": "clear_aligners",
+        "min_price": 104000,
+        "max_price": 234000
+      },
+      {
+        "code": "scaling_polish",
+        "min_price": 2500,
+        "max_price": 6000
+      }
+    ],
+    "brands": [
+      "E-max",
+      "Invisalign"
+    ],
+    "equipment": [
+      "digital_smile_design",
+      "intraoral_scanner",
+      "cad_cam"
+    ],
+    "price_tier": "premium",
+    "accepts_international": false,
+    "avg_response_hours": 5,
+    "bio": "Lamina kaplama, kompozit bonding ve beyazlatma ile gülüş estetiği çalışıyorum. Hafif çapraşıklığı şeffaf plakla düzeltip ardından estetik restorasyon planlıyoruz.",
+    "license_number": "TDB-06-10959",
+    "email": "klinik07@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. Emre Çelik",
+    "clinic_name": "Çelik Ortodonti",
+    "city": "Ankara",
+    "district": "Yenimahalle",
+    "latitude": 39.965,
+    "longitude": 32.81,
+    "primary_specialty": "orthodontics",
+    "sub_specialties": [],
+    "years_experience": 20,
+    "languages": [
+      "tr",
+      "en"
+    ],
+    "procedures": [
+      {
+        "code": "fixed_braces",
+        "min_price": 60000,
+        "max_price": 120000
+      },
+      {
+        "code": "clear_aligners",
+        "min_price": 80000,
+        "max_price": 180000
+      },
+      {
+        "code": "retainer",
+        "min_price": 5000,
+        "max_price": 10000
+      }
+    ],
+    "brands": [
+      "Damon",
+      "3M"
+    ],
+    "equipment": [
+      "cbct_3d",
+      "intraoral_scanner"
+    ],
+    "price_tier": "standard",
+    "accepts_international": false,
+    "avg_response_hours": 24,
+    "bio": "Yirmi yıldır yalnızca ortodonti yapıyorum. İleri düzey çapraşıklık, çene darlığı ve kapanış bozukluklarında sabit tel tedavisi ana uzmanlığım.",
+    "license_number": "TDB-06-11096",
+    "email": "klinik08@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. Deniz Koç",
+    "clinic_name": "Koç İmplant Kliniği",
+    "city": "Ankara",
+    "district": "Keçiören",
+    "latitude": 39.98,
+    "longitude": 32.865,
+    "primary_specialty": "implantology",
+    "sub_specialties": [
+      "oral_surgery"
+    ],
+    "years_experience": 10,
+    "languages": [
+      "tr"
+    ],
+    "procedures": [
+      {
+        "code": "implant_single",
+        "min_price": 20000,
+        "max_price": 44000
+      },
+      {
+        "code": "extraction_surgical",
+        "min_price": 4000,
+        "max_price": 9500
+      },
+      {
+        "code": "extraction_simple",
+        "min_price": 1500,
+        "max_price": 4000
+      },
+      {
+        "code": "zirconia_crown",
+        "min_price": 6500,
+        "max_price": 13000
+      }
+    ],
+    "brands": [
+      "Medentika",
+      "Straumann"
+    ],
+    "equipment": [
+      "cbct_3d"
+    ],
+    "price_tier": "economy",
+    "accepts_international": false,
+    "avg_response_hours": 8,
+    "bio": "Eksik diş ve çekim sonrası implant uygulamaları yapıyorum. Bütçe dostu implant seçenekleri ve aynı gün geçici diş planlaması sunuyoruz.",
+    "license_number": "TDB-06-11233",
+    "email": "klinik09@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. Gizem Polat",
+    "clinic_name": "Polat Diş Kliniği",
+    "city": "Ankara",
+    "district": "Etimesgut",
+    "latitude": 39.95,
+    "longitude": 32.67,
+    "primary_specialty": "general",
+    "sub_specialties": [
+      "endodontics",
+      "pedodontics"
+    ],
+    "years_experience": 8,
+    "languages": [
+      "tr"
+    ],
+    "procedures": [
+      {
+        "code": "root_canal",
+        "min_price": 4000,
+        "max_price": 9500
+      },
+      {
+        "code": "whitening_home",
+        "min_price": 3000,
+        "max_price": 6500
+      },
+      {
+        "code": "composite_bonding",
+        "min_price": 2500,
+        "max_price": 5500
+      },
+      {
+        "code": "scaling_polish",
+        "min_price": 1500,
+        "max_price": 3500
+      },
+      {
+        "code": "composite_filling",
+        "min_price": 2000,
+        "max_price": 5000
+      },
+      {
+        "code": "extraction_simple",
+        "min_price": 1500,
+        "max_price": 4000
+      }
+    ],
+    "brands": [
+      "Dentsply"
+    ],
+    "equipment": [
+      "microscope"
+    ],
+    "price_tier": "economy",
+    "accepts_international": false,
+    "avg_response_hours": 6,
+    "bio": "Çocuk ve yetişkinlerde dolgu, kanal tedavisi ve koruyucu hekimlik. Diş hekimi korkusu olan hastalarla sabırlı ve açıklayıcı çalışıyoruz.",
+    "license_number": "TDB-06-11370",
+    "email": "klinik10@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. Kerem Acar",
+    "clinic_name": "Acar Estetik Diş",
+    "city": "İzmir",
+    "district": "Alsancak",
+    "latitude": 38.437,
+    "longitude": 27.143,
+    "primary_specialty": "cosmetic",
+    "sub_specialties": [
+      "prosthodontics"
+    ],
+    "years_experience": 15,
+    "languages": [
+      "tr",
+      "en",
+      "de"
+    ],
+    "procedures": [
+      {
+        "code": "emax_veneer",
+        "min_price": 15500,
+        "max_price": 28500
+      },
+      {
+        "code": "zirconia_crown",
+        "min_price": 10500,
+        "max_price": 21000
+      },
+      {
+        "code": "whitening_office",
+        "min_price": 8000,
+        "max_price": 15500
+      },
+      {
+        "code": "composite_bonding",
+        "min_price": 4000,
+        "max_price": 9000
+      },
+      {
+        "code": "scaling_polish",
+        "min_price": 2500,
+        "max_price": 6000
+      }
+    ],
+    "brands": [
+      "E-max",
+      "Ivoclar"
+    ],
+    "equipment": [
+      "digital_smile_design",
+      "cad_cam",
+      "intraoral_scanner"
+    ],
+    "price_tier": "premium",
+    "accepts_international": true,
+    "avg_response_hours": 4,
+    "bio": "Hollywood gülüşü, zirkonyum ve E-max lamina vakalarında uluslararası hastalarla çalışıyorum. Renklenmiş, aşınmış ve kırık ön dişlerde tek seansta CAD/CAM restorasyon yapabiliyoruz.",
+    "license_number": "TDB-35-11507",
+    "email": "klinik11@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. İrem Kurt",
+    "clinic_name": "Kurt Ortodonti ve Çocuk Diş",
+    "city": "İzmir",
+    "district": "Karşıyaka",
+    "latitude": 38.46,
+    "longitude": 27.11,
+    "primary_specialty": "orthodontics",
+    "sub_specialties": [
+      "pedodontics"
+    ],
+    "years_experience": 7,
+    "languages": [
+      "tr",
+      "en"
+    ],
+    "procedures": [
+      {
+        "code": "clear_aligners",
+        "min_price": 80000,
+        "max_price": 180000
+      },
+      {
+        "code": "fixed_braces",
+        "min_price": 60000,
+        "max_price": 120000
+      },
+      {
+        "code": "retainer",
+        "min_price": 5000,
+        "max_price": 10000
+      },
+      {
+        "code": "scaling_polish",
+        "min_price": 2000,
+        "max_price": 4500
+      }
+    ],
+    "brands": [
+      "Invisalign"
+    ],
+    "equipment": [
+      "intraoral_scanner"
+    ],
+    "price_tier": "standard",
+    "accepts_international": false,
+    "avg_response_hours": 10,
+    "bio": "Ergen ve yetişkinlerde şeffaf plak tedavisi, çocuklarda erken dönem ortodonti. Hafif ve orta düzey diş sıkışıklığı vakalarına odaklanıyorum.",
+    "license_number": "TDB-35-11644",
+    "email": "klinik12@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. Onur Güneş",
+    "clinic_name": "Güneş Periodontal Sağlık",
+    "city": "İzmir",
+    "district": "Bornova",
+    "latitude": 38.469,
+    "longitude": 27.22,
+    "primary_specialty": "periodontology",
+    "sub_specialties": [
+      "general"
+    ],
+    "years_experience": 13,
+    "languages": [
+      "tr"
+    ],
+    "procedures": [
+      {
+        "code": "perio_deep_cleaning",
+        "min_price": 4000,
+        "max_price": 9000
+      },
+      {
+        "code": "gum_graft",
+        "min_price": 12000,
+        "max_price": 25000
+      },
+      {
+        "code": "scaling_polish",
+        "min_price": 2000,
+        "max_price": 4500
+      },
+      {
+        "code": "composite_filling",
+        "min_price": 2500,
+        "max_price": 6000
+      }
+    ],
+    "brands": [
+      "Geistlich"
+    ],
+    "equipment": [
+      "dental_laser"
+    ],
+    "price_tier": "standard",
+    "accepts_international": false,
+    "avg_response_hours": 12,
+    "bio": "Diş eti hastalıkları, diş eti çekilmesi ve ağız kokusu tedavisi. Lazer destekli küretaj ve düzenli periodontal bakım programları uyguluyoruz.",
+    "license_number": "TDB-35-11781",
+    "email": "klinik13@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. Pınar Tekin",
+    "clinic_name": "Tekin Dental Clinic",
+    "city": "Antalya",
+    "district": "Muratpaşa",
+    "latitude": 36.885,
+    "longitude": 30.705,
+    "primary_specialty": "prosthodontics",
+    "sub_specialties": [
+      "cosmetic",
+      "implantology"
+    ],
+    "years_experience": 17,
+    "languages": [
+      "tr",
+      "en",
+      "de",
+      "ru"
+    ],
+    "procedures": [
+      {
+        "code": "zirconia_crown",
+        "min_price": 10500,
+        "max_price": 21000
+      },
+      {
+        "code": "emax_veneer",
+        "min_price": 15500,
+        "max_price": 28500
+      },
+      {
+        "code": "implant_single",
+        "min_price": 32500,
+        "max_price": 71500
+      },
+      {
+        "code": "whitening_office",
+        "min_price": 8000,
+        "max_price": 15500
+      },
+      {
+        "code": "scaling_polish",
+        "min_price": 2500,
+        "max_price": 6000
+      }
+    ],
+    "brands": [
+      "Straumann",
+      "E-max",
+      "Ivoclar"
+    ],
+    "equipment": [
+      "cad_cam",
+      "cbct_3d",
+      "intraoral_scanner",
+      "digital_smile_design"
+    ],
+    "price_tier": "premium",
+    "accepts_international": true,
+    "avg_response_hours": 2,
+    "bio": "Sağlık turizmi hastaları için tam ağız rehabilitasyonu: zirkonyum kron, lamina ve implant üstü protezler. Tedaviyi beş ila yedi günlük ziyaretlere sığdıracak şekilde planlıyoruz.",
+    "license_number": "TDB-07-11918",
+    "email": "klinik14@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. Hakan Bulut",
+    "clinic_name": "Bulut İmplant Merkezi",
+    "city": "Antalya",
+    "district": "Konyaaltı",
+    "latitude": 36.87,
+    "longitude": 30.64,
+    "primary_specialty": "implantology",
+    "sub_specialties": [
+      "prosthodontics"
+    ],
+    "years_experience": 12,
+    "languages": [
+      "tr",
+      "en",
+      "ru"
+    ],
+    "procedures": [
+      {
+        "code": "implant_single",
+        "min_price": 25000,
+        "max_price": 55000
+      },
+      {
+        "code": "zirconia_crown",
+        "min_price": 8000,
+        "max_price": 16000
+      },
+      {
+        "code": "extraction_surgical",
+        "min_price": 5000,
+        "max_price": 12000
+      },
+      {
+        "code": "extraction_simple",
+        "min_price": 2000,
+        "max_price": 5000
+      }
+    ],
+    "brands": [
+      "Nobel Biocare",
+      "Osstem"
+    ],
+    "equipment": [
+      "cbct_3d",
+      "sedation"
+    ],
+    "price_tier": "standard",
+    "accepts_international": true,
+    "avg_response_hours": 5,
+    "bio": "İmplant ve implant üstü zirkonyum kron uygulamaları. Çok sayıda eksik dişte bilgisayar destekli cerrahi kılavuzla planlama yapıyoruz.",
+    "license_number": "TDB-07-12055",
+    "email": "klinik15@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. Seda Yavuz",
+    "clinic_name": "Yavuz Diş Polikliniği",
+    "city": "Antalya",
+    "district": "Kepez",
+    "latitude": 36.93,
+    "longitude": 30.72,
+    "primary_specialty": "general",
+    "sub_specialties": [
+      "cosmetic"
+    ],
+    "years_experience": 5,
+    "languages": [
+      "tr",
+      "en"
+    ],
+    "procedures": [
+      {
+        "code": "whitening_home",
+        "min_price": 3000,
+        "max_price": 6500
+      },
+      {
+        "code": "whitening_office",
+        "min_price": 5000,
+        "max_price": 9500
+      },
+      {
+        "code": "composite_bonding",
+        "min_price": 2500,
+        "max_price": 5500
+      },
+      {
+        "code": "scaling_polish",
+        "min_price": 1500,
+        "max_price": 3500
+      },
+      {
+        "code": "composite_filling",
+        "min_price": 2000,
+        "max_price": 5000
+      },
+      {
+        "code": "extraction_simple",
+        "min_price": 1500,
+        "max_price": 4000
+      }
+    ],
+    "brands": [
+      "Opalescence"
+    ],
+    "equipment": [],
+    "price_tier": "economy",
+    "accepts_international": false,
+    "avg_response_hours": 8,
+    "bio": "Genel muayene, dolgu, temizlik ve beyazlatma. Küçük kırık ve aralıklarda kompozit bonding ile hızlı ve ekonomik çözümler.",
+    "license_number": "TDB-07-12192",
+    "email": "klinik16@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. Tolga Erdem",
+    "clinic_name": "Erdem Ortodonti",
+    "city": "Bursa",
+    "district": "Nilüfer",
+    "latitude": 40.213,
+    "longitude": 28.96,
+    "primary_specialty": "orthodontics",
+    "sub_specialties": [],
+    "years_experience": 14,
+    "languages": [
+      "tr",
+      "en"
+    ],
+    "procedures": [
+      {
+        "code": "fixed_braces",
+        "min_price": 60000,
+        "max_price": 120000
+      },
+      {
+        "code": "clear_aligners",
+        "min_price": 80000,
+        "max_price": 180000
+      },
+      {
+        "code": "retainer",
+        "min_price": 5000,
+        "max_price": 10000
+      }
+    ],
+    "brands": [
+      "Invisalign",
+      "Damon"
+    ],
+    "equipment": [
+      "intraoral_scanner",
+      "cbct_3d"
+    ],
+    "price_tier": "standard",
+    "accepts_international": false,
+    "avg_response_hours": 12,
+    "bio": "Diş teli ve şeffaf plak tedavileri. Ön dişlerde çapraşıklık, diastema ve açık kapanış vakalarında kişiye özel planlama yapıyorum.",
+    "license_number": "TDB-16-12329",
+    "email": "klinik17@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. Melis Doğan",
+    "clinic_name": "Doğan Estetik ve İmplant",
+    "city": "Bursa",
+    "district": "Osmangazi",
+    "latitude": 40.19,
+    "longitude": 29.06,
+    "primary_specialty": "prosthodontics",
+    "sub_specialties": [
+      "implantology",
+      "cosmetic"
+    ],
+    "years_experience": 19,
+    "languages": [
+      "tr"
+    ],
+    "procedures": [
+      {
+        "code": "zirconia_crown",
+        "min_price": 8000,
+        "max_price": 16000
+      },
+      {
+        "code": "implant_single",
+        "min_price": 25000,
+        "max_price": 55000
+      },
+      {
+        "code": "emax_veneer",
+        "min_price": 12000,
+        "max_price": 22000
+      },
+      {
+        "code": "composite_bonding",
+        "min_price": 3000,
+        "max_price": 7000
+      },
+      {
+        "code": "scaling_polish",
+        "min_price": 2000,
+        "max_price": 4500
+      }
+    ],
+    "brands": [
+      "Straumann",
+      "E-max"
+    ],
+    "equipment": [
+      "cad_cam",
+      "cbct_3d"
+    ],
+    "price_tier": "standard",
+    "accepts_international": false,
+    "avg_response_hours": 10,
+    "bio": "Kron, köprü ve implant üstü protezlerde uzun dönem takip odaklı çalışıyorum. Aşınmış ve kırık dişlerin zirkonyum kronla onarımı en sık yaptığım işlem.",
+    "license_number": "TDB-16-12466",
+    "email": "klinik18@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. Barış Aksoy",
+    "clinic_name": "Aksoy Endodonti",
+    "city": "Bursa",
+    "district": "Yıldırım",
+    "latitude": 40.185,
+    "longitude": 29.11,
+    "primary_specialty": "endodontics",
+    "sub_specialties": [],
+    "years_experience": 11,
+    "languages": [
+      "tr"
+    ],
+    "procedures": [
+      {
+        "code": "root_canal",
+        "min_price": 5000,
+        "max_price": 12000
+      },
+      {
+        "code": "composite_filling",
+        "min_price": 2500,
+        "max_price": 6000
+      },
+      {
+        "code": "zirconia_crown",
+        "min_price": 8000,
+        "max_price": 16000
+      }
+    ],
+    "brands": [
+      "VDW"
+    ],
+    "equipment": [
+      "microscope",
+      "cbct_3d"
+    ],
+    "price_tier": "standard",
+    "accepts_international": false,
+    "avg_response_hours": 6,
+    "bio": "Yalnızca kanal tedavisi ve kanal tedavisi yenileme yapıyorum. Apse, derin çürük ve travma sonrası renk değiştiren dişlerde mikroskop destekli tedavi.",
+    "license_number": "TDB-16-12603",
+    "email": "klinik19@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. Ceren Özdemir",
+    "clinic_name": "Özdemir Diş Kliniği",
+    "city": "Adana",
+    "district": "Seyhan",
+    "latitude": 36.99,
+    "longitude": 35.33,
+    "primary_specialty": "general",
+    "sub_specialties": [
+      "periodontology"
+    ],
+    "years_experience": 9,
+    "languages": [
+      "tr"
+    ],
+    "procedures": [
+      {
+        "code": "perio_deep_cleaning",
+        "min_price": 3000,
+        "max_price": 7000
+      },
+      {
+        "code": "whitening_home",
+        "min_price": 3000,
+        "max_price": 6500
+      },
+      {
+        "code": "composite_bonding",
+        "min_price": 2500,
+        "max_price": 5500
+      },
+      {
+        "code": "scaling_polish",
+        "min_price": 1500,
+        "max_price": 3500
+      },
+      {
+        "code": "composite_filling",
+        "min_price": 2000,
+        "max_price": 5000
+      },
+      {
+        "code": "extraction_simple",
+        "min_price": 1500,
+        "max_price": 4000
+      }
+    ],
+    "brands": [
+      "Opalescence"
+    ],
+    "equipment": [
+      "dental_laser"
+    ],
+    "price_tier": "economy",
+    "accepts_international": false,
+    "avg_response_hours": 8,
+    "bio": "Diş taşı temizliği, diş eti bakımı, dolgu ve beyazlatma. Düzenli kontrol ve koruyucu hekimlikle büyük tedavilerin önüne geçmeyi hedefliyoruz.",
+    "license_number": "TDB-01-12740",
+    "email": "klinik20@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. Uğur Karaca",
+    "clinic_name": "Karaca Ağız Diş Çene Cerrahisi",
+    "city": "Adana",
+    "district": "Çukurova",
+    "latitude": 37.04,
+    "longitude": 35.29,
+    "primary_specialty": "oral_surgery",
+    "sub_specialties": [
+      "implantology"
+    ],
+    "years_experience": 16,
+    "languages": [
+      "tr",
+      "en"
+    ],
+    "procedures": [
+      {
+        "code": "extraction_surgical",
+        "min_price": 5000,
+        "max_price": 12000
+      },
+      {
+        "code": "extraction_simple",
+        "min_price": 2000,
+        "max_price": 5000
+      },
+      {
+        "code": "implant_single",
+        "min_price": 25000,
+        "max_price": 55000
+      }
+    ],
+    "brands": [
+      "Straumann"
+    ],
+    "equipment": [
+      "cbct_3d",
+      "sedation"
+    ],
+    "price_tier": "standard",
+    "accepts_international": false,
+    "avg_response_hours": 12,
+    "bio": "Gömülü yirmilik diş çekimi, kist operasyonları ve implant cerrahisi. Sedasyon altında ağrısız cerrahi çekim uyguluyoruz.",
+    "license_number": "TDB-01-12877",
+    "email": "klinik21@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. Nazlı Çetin",
+    "clinic_name": "Çetin Gülüş Tasarımı",
+    "city": "Konya",
+    "district": "Selçuklu",
+    "latitude": 37.93,
+    "longitude": 32.5,
+    "primary_specialty": "cosmetic",
+    "sub_specialties": [
+      "orthodontics"
+    ],
+    "years_experience": 8,
+    "languages": [
+      "tr"
+    ],
+    "procedures": [
+      {
+        "code": "emax_veneer",
+        "min_price": 12000,
+        "max_price": 22000
+      },
+      {
+        "code": "composite_bonding",
+        "min_price": 3000,
+        "max_price": 7000
+      },
+      {
+        "code": "whitening_office",
+        "min_price": 6000,
+        "max_price": 12000
+      },
+      {
+        "code": "clear_aligners",
+        "min_price": 80000,
+        "max_price": 180000
+      },
+      {
+        "code": "scaling_polish",
+        "min_price": 2000,
+        "max_price": 4500
+      }
+    ],
+    "brands": [
+      "E-max",
+      "Invisalign"
+    ],
+    "equipment": [
+      "digital_smile_design",
+      "intraoral_scanner"
+    ],
+    "price_tier": "standard",
+    "accepts_international": false,
+    "avg_response_hours": 6,
+    "bio": "Beyazlatma, bonding ve lamina ile doğal görünümlü gülüş tasarımı. Hafif çapraşıklıkta önce şeffaf plakla hizalama öneriyorum.",
+    "license_number": "TDB-42-13014",
+    "email": "klinik22@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. Serkan Yalçın",
+    "clinic_name": "Yalçın İmplant ve Protez",
+    "city": "Gaziantep",
+    "district": "Şehitkamil",
+    "latitude": 37.08,
+    "longitude": 37.36,
+    "primary_specialty": "implantology",
+    "sub_specialties": [
+      "prosthodontics",
+      "oral_surgery"
+    ],
+    "years_experience": 13,
+    "languages": [
+      "tr",
+      "ar",
+      "en"
+    ],
+    "procedures": [
+      {
+        "code": "implant_single",
+        "min_price": 20000,
+        "max_price": 44000
+      },
+      {
+        "code": "zirconia_crown",
+        "min_price": 6500,
+        "max_price": 13000
+      },
+      {
+        "code": "extraction_surgical",
+        "min_price": 4000,
+        "max_price": 9500
+      },
+      {
+        "code": "extraction_simple",
+        "min_price": 1500,
+        "max_price": 4000
+      }
+    ],
+    "brands": [
+      "Osstem",
+      "Medentika"
+    ],
+    "equipment": [
+      "cbct_3d"
+    ],
+    "price_tier": "economy",
+    "accepts_international": true,
+    "avg_response_hours": 6,
+    "bio": "Eksik dişlerde ekonomik implant ve zirkonyum kron çözümleri. Arapça konuşan hastalara tedavi sürecinde tercüman desteği veriyoruz.",
+    "license_number": "TDB-27-13151",
+    "email": "klinik23@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. Ebru Şimşek",
+    "clinic_name": "Şimşek Periodontoloji ve Estetik",
+    "city": "Eskişehir",
+    "district": "Tepebaşı",
+    "latitude": 39.79,
+    "longitude": 30.5,
+    "primary_specialty": "periodontology",
+    "sub_specialties": [
+      "cosmetic"
+    ],
+    "years_experience": 10,
+    "languages": [
+      "tr",
+      "en"
+    ],
+    "procedures": [
+      {
+        "code": "perio_deep_cleaning",
+        "min_price": 4000,
+        "max_price": 9000
+      },
+      {
+        "code": "gum_graft",
+        "min_price": 12000,
+        "max_price": 25000
+      },
+      {
+        "code": "scaling_polish",
+        "min_price": 2000,
+        "max_price": 4500
+      },
+      {
+        "code": "whitening_office",
+        "min_price": 6000,
+        "max_price": 12000
+      }
+    ],
+    "brands": [
+      "Geistlich",
+      "Philips Zoom"
+    ],
+    "equipment": [
+      "dental_laser"
+    ],
+    "price_tier": "standard",
+    "accepts_international": false,
+    "avg_response_hours": 10,
+    "bio": "Diş eti çekilmesinde greft, dişeti estetiği ve lazerle diş eti şekillendirme. Sağlıklı diş eti olmadan estetik tedaviye başlamıyoruz.",
+    "license_number": "TDB-26-13288",
+    "email": "klinik24@clarident.app"
+  },
+  {
+    "dentist_name": "Dr. Volkan Taş",
+    "clinic_name": "Taş Dental Bodrum",
+    "city": "Muğla",
+    "district": "Bodrum",
+    "latitude": 37.034,
+    "longitude": 27.43,
+    "primary_specialty": "prosthodontics",
+    "sub_specialties": [
+      "cosmetic",
+      "implantology"
+    ],
+    "years_experience": 21,
+    "languages": [
+      "tr",
+      "en",
+      "de",
+      "nl"
+    ],
+    "procedures": [
+      {
+        "code": "zirconia_crown",
+        "min_price": 10500,
+        "max_price": 21000
+      },
+      {
+        "code": "emax_veneer",
+        "min_price": 15500,
+        "max_price": 28500
+      },
+      {
+        "code": "implant_single",
+        "min_price": 32500,
+        "max_price": 71500
+      },
+      {
+        "code": "whitening_office",
+        "min_price": 8000,
+        "max_price": 15500
+      },
+      {
+        "code": "composite_bonding",
+        "min_price": 4000,
+        "max_price": 9000
+      },
+      {
+        "code": "scaling_polish",
+        "min_price": 2500,
+        "max_price": 6000
+      }
+    ],
+    "brands": [
+      "Straumann",
+      "E-max",
+      "Ivoclar"
+    ],
+    "equipment": [
+      "cad_cam",
+      "cbct_3d",
+      "intraoral_scanner",
+      "digital_smile_design"
+    ],
+    "price_tier": "premium",
+    "accepts_international": true,
+    "avg_response_hours": 3,
+    "bio": "Yurt dışından gelen hastalarda tam gülüş yenileme: zirkonyum, lamina ve implant. Kendi laboratuvarımızla kaplamaları birkaç günde teslim ediyoruz.",
+    "license_number": "TDB-48-13425",
+    "email": "klinik25@clarident.app"
+  }
+]

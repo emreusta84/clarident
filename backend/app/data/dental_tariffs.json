@@ -1,0 +1,433 @@
+{
+  "version": "2027.1",
+  "currency": "TRY",
+  "note": "Illustrative reference ranges for a demo dataset; not an official fee schedule.",
+  "procedures": [
+    {
+      "code": "scaling_polish",
+      "name": "Diş taşı temizliği ve polisaj",
+      "category": "hygiene",
+      "unit": "per_case",
+      "min_price": 2000,
+      "max_price": 4500,
+      "visits_min": 1,
+      "visits_max": 1,
+      "weeks_min": 0,
+      "weeks_max": 0
+    },
+    {
+      "code": "whitening_home",
+      "name": "Ev tipi beyazlatma",
+      "category": "whitening",
+      "unit": "per_case",
+      "min_price": 4000,
+      "max_price": 8000,
+      "visits_min": 2,
+      "visits_max": 2,
+      "weeks_min": 2,
+      "weeks_max": 3
+    },
+    {
+      "code": "whitening_office",
+      "name": "Ofis tipi beyazlatma",
+      "category": "whitening",
+      "unit": "per_case",
+      "min_price": 6000,
+      "max_price": 12000,
+      "visits_min": 1,
+      "visits_max": 2,
+      "weeks_min": 0,
+      "weeks_max": 1
+    },
+    {
+      "code": "composite_filling",
+      "name": "Kompozit dolgu",
+      "category": "restorative",
+      "unit": "per_tooth",
+      "min_price": 2500,
+      "max_price": 6000,
+      "visits_min": 1,
+      "visits_max": 1,
+      "weeks_min": 0,
+      "weeks_max": 0
+    },
+    {
+      "code": "composite_bonding",
+      "name": "Kompozit bonding",
+      "category": "restorative",
+      "unit": "per_tooth",
+      "min_price": 3000,
+      "max_price": 7000,
+      "visits_min": 1,
+      "visits_max": 1,
+      "weeks_min": 0,
+      "weeks_max": 0
+    },
+    {
+      "code": "emax_veneer",
+      "name": "E-max lamina kaplama",
+      "category": "veneers",
+      "unit": "per_tooth",
+      "min_price": 12000,
+      "max_price": 22000,
+      "visits_min": 2,
+      "visits_max": 3,
+      "weeks_min": 1,
+      "weeks_max": 2
+    },
+    {
+      "code": "zirconia_crown",
+      "name": "Zirkonyum kron",
+      "category": "crowns",
+      "unit": "per_tooth",
+      "min_price": 8000,
+      "max_price": 16000,
+      "visits_min": 2,
+      "visits_max": 3,
+      "weeks_min": 1,
+      "weeks_max": 2
+    },
+    {
+      "code": "clear_aligners",
+      "name": "Şeffaf plak tedavisi",
+      "category": "orthodontics",
+      "unit": "per_case",
+      "min_price": 80000,
+      "max_price": 180000,
+      "visits_min": 6,
+      "visits_max": 12,
+      "weeks_min": 26,
+      "weeks_max": 78
+    },
+    {
+      "code": "fixed_braces",
+      "name": "Sabit tel tedavisi",
+      "category": "orthodontics",
+      "unit": "per_case",
+      "min_price": 60000,
+      "max_price": 120000,
+      "visits_min": 12,
+      "visits_max": 24,
+      "weeks_min": 52,
+      "weeks_max": 104
+    },
+    {
+      "code": "retainer",
+      "name": "Pekiştirme apareyi",
+      "category": "orthodontics",
+      "unit": "per_case",
+      "min_price": 5000,
+      "max_price": 10000,
+      "visits_min": 1,
+      "visits_max": 2,
+      "weeks_min": 0,
+      "weeks_max": 1
+    },
+    {
+      "code": "perio_deep_cleaning",
+      "name": "Küretaj (derin temizlik)",
+      "category": "periodontal",
+      "unit": "per_quadrant",
+      "min_price": 4000,
+      "max_price": 9000,
+      "visits_min": 1,
+      "visits_max": 1,
+      "weeks_min": 0,
+      "weeks_max": 1
+    },
+    {
+      "code": "gum_graft",
+      "name": "Diş eti grefti",
+      "category": "periodontal",
+      "unit": "per_tooth",
+      "min_price": 12000,
+      "max_price": 25000,
+      "visits_min": 2,
+      "visits_max": 3,
+      "weeks_min": 2,
+      "weeks_max": 6
+    },
+    {
+      "code": "root_canal",
+      "name": "Kanal tedavisi",
+      "category": "endodontic",
+      "unit": "per_tooth",
+      "min_price": 5000,
+      "max_price": 12000,
+      "visits_min": 1,
+      "visits_max": 3,
+      "weeks_min": 0,
+      "weeks_max": 2
+    },
+    {
+      "code": "implant_single",
+      "name": "Tek diş implant",
+      "category": "implant",
+      "unit": "per_tooth",
+      "min_price": 25000,
+      "max_price": 55000,
+      "visits_min": 3,
+      "visits_max": 5,
+      "weeks_min": 12,
+      "weeks_max": 24
+    },
+    {
+      "code": "extraction_simple",
+      "name": "Diş çekimi",
+      "category": "extraction",
+      "unit": "per_tooth",
+      "min_price": 2000,
+      "max_price": 5000,
+      "visits_min": 1,
+      "visits_max": 1,
+      "weeks_min": 0,
+      "weeks_max": 0
+    },
+    {
+      "code": "extraction_surgical",
+      "name": "Cerrahi diş çekimi",
+      "category": "extraction",
+      "unit": "per_tooth",
+      "min_price": 5000,
+      "max_price": 12000,
+      "visits_min": 1,
+      "visits_max": 2,
+      "weeks_min": 0,
+      "weeks_max": 1
+    }
+  ],
+  "category_rules": {
+    "hygiene": {
+      "low": [
+        {
+          "procedure": "scaling_polish",
+          "quantity": 1
+        }
+      ],
+      "moderate": [
+        {
+          "procedure": "scaling_polish",
+          "quantity": 1
+        }
+      ],
+      "complex": [
+        {
+          "procedure": "scaling_polish",
+          "quantity": 1
+        }
+      ]
+    },
+    "whitening": {
+      "low": [
+        {
+          "procedure": "whitening_home",
+          "quantity": 1
+        }
+      ],
+      "moderate": [
+        {
+          "procedure": "whitening_office",
+          "quantity": 1
+        }
+      ],
+      "complex": [
+        {
+          "procedure": "whitening_office",
+          "quantity": 1
+        },
+        {
+          "procedure": "whitening_home",
+          "quantity": 1
+        }
+      ]
+    },
+    "restorative": {
+      "low": [
+        {
+          "procedure": "composite_bonding",
+          "quantity": 1
+        }
+      ],
+      "moderate": [
+        {
+          "procedure": "composite_bonding",
+          "quantity": 2
+        }
+      ],
+      "complex": [
+        {
+          "procedure": "composite_bonding",
+          "quantity": 2
+        },
+        {
+          "procedure": "composite_filling",
+          "quantity": 2
+        }
+      ]
+    },
+    "veneers": {
+      "low": [
+        {
+          "procedure": "emax_veneer",
+          "quantity": 2
+        }
+      ],
+      "moderate": [
+        {
+          "procedure": "emax_veneer",
+          "quantity": 4
+        }
+      ],
+      "complex": [
+        {
+          "procedure": "emax_veneer",
+          "quantity": 8
+        }
+      ]
+    },
+    "crowns": {
+      "low": [
+        {
+          "procedure": "zirconia_crown",
+          "quantity": 1
+        }
+      ],
+      "moderate": [
+        {
+          "procedure": "zirconia_crown",
+          "quantity": 2
+        }
+      ],
+      "complex": [
+        {
+          "procedure": "zirconia_crown",
+          "quantity": 4
+        }
+      ]
+    },
+    "orthodontics": {
+      "low": [
+        {
+          "procedure": "clear_aligners",
+          "quantity": 1
+        },
+        {
+          "procedure": "retainer",
+          "quantity": 1
+        }
+      ],
+      "moderate": [
+        {
+          "procedure": "clear_aligners",
+          "quantity": 1
+        },
+        {
+          "procedure": "retainer",
+          "quantity": 1
+        }
+      ],
+      "complex": [
+        {
+          "procedure": "fixed_braces",
+          "quantity": 1
+        },
+        {
+          "procedure": "retainer",
+          "quantity": 1
+        }
+      ]
+    },
+    "periodontal": {
+      "low": [
+        {
+          "procedure": "perio_deep_cleaning",
+          "quantity": 1
+        }
+      ],
+      "moderate": [
+        {
+          "procedure": "perio_deep_cleaning",
+          "quantity": 2
+        }
+      ],
+      "complex": [
+        {
+          "procedure": "perio_deep_cleaning",
+          "quantity": 4
+        },
+        {
+          "procedure": "gum_graft",
+          "quantity": 1
+        }
+      ]
+    },
+    "endodontic": {
+      "low": [
+        {
+          "procedure": "root_canal",
+          "quantity": 1
+        }
+      ],
+      "moderate": [
+        {
+          "procedure": "root_canal",
+          "quantity": 1
+        },
+        {
+          "procedure": "zirconia_crown",
+          "quantity": 1
+        }
+      ],
+      "complex": [
+        {
+          "procedure": "root_canal",
+          "quantity": 2
+        },
+        {
+          "procedure": "zirconia_crown",
+          "quantity": 2
+        }
+      ]
+    },
+    "implant": {
+      "low": [
+        {
+          "procedure": "implant_single",
+          "quantity": 1
+        }
+      ],
+      "moderate": [
+        {
+          "procedure": "implant_single",
+          "quantity": 2
+        }
+      ],
+      "complex": [
+        {
+          "procedure": "implant_single",
+          "quantity": 4
+        }
+      ]
+    },
+    "extraction": {
+      "low": [
+        {
+          "procedure": "extraction_simple",
+          "quantity": 1
+        }
+      ],
+      "moderate": [
+        {
+          "procedure": "extraction_simple",
+          "quantity": 2
+        }
+      ],
+      "complex": [
+        {
+          "procedure": "extraction_surgical",
+          "quantity": 2
+        }
+      ]
+    }
+  }
+}
