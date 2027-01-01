@@ -174,8 +174,8 @@ MOCK_CASES: dict[str, VisualExtraction] = {
             ),
             _obs(
                 "missing_tooth",
-                "Eksik diş",
-                "Alt arka bölgede bir diş boşluğu mevcut.",
+                "Eksik dişler",
+                "Alt arka bölgede birden fazla diş boşluğu mevcut.",
                 0.88,
                 Region.lower_posterior,
             ),
