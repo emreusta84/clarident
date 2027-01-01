@@ -51,8 +51,7 @@ class InvalidImage(PipelineError):
 class NotDentalImage(PipelineError):
     code = "not_dental_image"
     user_message = (
-        "Bu fotoğrafta ağız içi görünmüyor. Lütfen dişleriniz net görünecek şekilde "
-        "yeniden çekin."
+        "Bu fotoğrafta ağız içi görünmüyor. Lütfen dişleriniz net görünecek şekilde yeniden çekin."
     )
 
 
@@ -344,9 +343,7 @@ class OpenAIVisionProvider(JsonVisionProvider):
                         {"type": "text", "text": user},
                         {
                             "type": "image_url",
-                            "image_url": {
-                                "url": f"data:{image.mime_type};base64,{image.base64}"
-                            },
+                            "image_url": {"url": f"data:{image.mime_type};base64,{image.base64}"},
                         },
                     ],
                 },

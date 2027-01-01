@@ -1,7 +1,7 @@
 """Populate the database with demo clinics and accounts.
 
-    python -m app.scripts.seed           # no-op when data already exists
-    python -m app.scripts.seed --reset   # wipe and reseed
+python -m app.scripts.seed           # no-op when data already exists
+python -m app.scripts.seed --reset   # wipe and reseed
 """
 
 import argparse
@@ -14,12 +14,13 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.database import get_engine, get_sessionmaker
 from app.core.security import hash_password
-from app.models import Clinic, PatientProfile, Report, User
-from app.models.enums import BudgetTier, UserRole
+from app.models import Clinic, Consultation, PatientProfile, Report, User
+from app.models.enums import BudgetTier, ConsultationStatus, UserRole
 from app.services.ai_pipeline import MOCK_CASES, Assessment, apply_output_guardrails
 from app.services.clinic_text import clinic_embedding_text
 from app.services.cost_estimator import estimate_costs
 from app.services.embeddings import get_embedder
+from app.services.matching_engine import rank_clinics
 from app.services.reports import build_report
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
@@ -129,12 +130,34 @@ async def seed_reports(session: AsyncSession, patients: list[User]) -> list[Repo
     return reports
 
 
+async def seed_consultations(
+    session: AsyncSession, patients: list[User], reports: list[Report]
+) -> None:
+    """Send each sample report to its two best matches so the clinic dashboards are not empty."""
+    statuses = [ConsultationStatus.new, ConsultationStatus.reviewed]
+    for (patient_index, _, complaint), report in zip(SAMPLE_REPORTS, reports, strict=True):
+        patient = patients[patient_index]
+        matches = await rank_clinics(session, report, patient.patient_profile, limit=2)
+        for match, status in zip(matches, statuses, strict=False):
+            session.add(
+                Consultation(
+                    report_id=report.id,
+                    clinic_id=match.clinic.id,
+                    patient_id=patient.id,
+                    message=complaint,
+                    match_percent=match.match_percent,
+                    status=status,
+                )
+            )
+
+
 async def seed(session: AsyncSession) -> None:
     # One bcrypt round for all demo accounts keeps container startup fast.
     password_hash = hash_password(DEMO_PASSWORD)
     await seed_clinics(session, password_hash)
     patients = await seed_patients(session, password_hash)
-    await seed_reports(session, patients)
+    reports = await seed_reports(session, patients)
+    await seed_consultations(session, patients, reports)
     await session.commit()
 
 
