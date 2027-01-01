@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 
-app = FastAPI(title="DentAI API", version="0.1.0")
+app = FastAPI(title="Clarident API", version="0.1.0")
 
 
 @app.get("/health", tags=["meta"])

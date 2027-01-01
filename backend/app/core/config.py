@@ -7,7 +7,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
-    database_url: str = "postgresql+asyncpg://dentai:dentai@localhost:5432/dentai"
+    database_url: str = "postgresql+asyncpg://clarident:clarident@localhost:5432/clarident"
     db_null_pool: bool = False
 
     jwt_secret: str = "local-dev-secret-not-for-production"
