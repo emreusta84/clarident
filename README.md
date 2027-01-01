@@ -71,9 +71,19 @@ make ios-gen
 open ios/Clarident.xcodeproj
 ```
 
+Testleri komut satırından çalıştırmak için (cihaz adını `xcrun simctl list devices available`
+çıktısındaki bir Simulator ile değiştirin):
+
+```bash
+cd ios
+xcodebuild test -project Clarident.xcodeproj -scheme Clarident \
+  -destination 'platform=iOS Simulator,name=iPhone 17'
+```
+
 Simulator'da çalıştırın; uygulama `http://localhost:8000` adresindeki API'ye bağlanır
 (`ios/project.yml` içindeki `APIBaseURL`). Simulator'da kamera olmadığı için giriş ekranındaki demo
-hesaplarını ve değerlendirme ekranındaki demo vakaları kullanın.
+hesaplarını ve değerlendirme ekranındaki demo vakaları kullanın. Kamera izni uyarısı ve fotoğraf
+seçici gibi sistem ekranları uygulamanın değil cihazın dilinde görünür.
 
 ### Demo hesapları
 
