@@ -122,7 +122,7 @@ struct Catalog: Codable, Equatable, Sendable {
     let equipmentOptions: [EquipmentOption]
 }
 
-struct Observation: Codable, Equatable, Identifiable, Sendable {
+struct ReportObservation: Codable, Equatable, Identifiable, Sendable {
     let code: String
     let label: String
     let description: String
@@ -163,7 +163,7 @@ struct Report: Codable, Equatable, Identifiable, Hashable, Sendable {
     let createdAt: Date
     let complaint: String
     let provider: String
-    let observations: [Observation]
+    let observations: [ReportObservation]
     let affectedRegions: [Region]
     let suggestedCategories: [TreatmentCategory]
     let complexityLevel: ComplexityLevel
@@ -256,7 +256,7 @@ struct DemoCase: Identifiable, Equatable, Sendable {
         DemoCase(
             id: "recession_missing",
             title: "Diş eti çekilmesi ve eksik diş",
-            subtitle: "Çekilme, eksik arka diş"
+            subtitle: "Çekilme, eksik arka dişler"
         ),
     ]
 }
